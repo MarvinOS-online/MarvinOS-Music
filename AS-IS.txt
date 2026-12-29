@@ -1,0 +1,33 @@
+MarvinOS AS-IS Notice (hardware and software risk)
+=================================================
+
+IMPORTANT — READ BEFORE INSTALLING OR RUNNING MarvinOS / marvinos-music /
+marvinos-desktop / marvinos-setup / the MarvinOS installer ISO.
+
+THE SOFTWARE AND ANY ASSOCIATED INSTALLER, DRIVERS, FIRMWARE HELPERS, AND
+CONFIGURATION CHANGES ARE PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND,
+EXPRESS OR IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF
+MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE, AND NONINFRINGEMENT.
+
+TO THE MAXIMUM EXTENT PERMITTED BY APPLICABLE LAW, IN NO EVENT SHALL THE
+AUTHORS, COPYRIGHT HOLDERS, DISTRIBUTORS, OR CONTRIBUTORS BE LIABLE FOR ANY
+CLAIM, DAMAGES, OR OTHER LIABILITY — WHETHER IN CONTRACT, TORT, OR OTHERWISE —
+ARISING FROM, OUT OF, OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER
+DEALINGS IN THE SOFTWARE, INCLUDING WITHOUT LIMITATION:
+
+  • Loss of data, files, or generated audio
+  • GPU driver or model runtime problems
+  • System instability or out-of-memory conditions
+  • Thermal, power, or performance side effects
+  • Licensing problems in third-party model weights or generated works
+  • Any direct, indirect, incidental, special, consequential, or punitive damages
+
+You acknowledge that this tree explores third-party models and runtimes, each
+under its own license. You accept full responsibility for backups, reviewing
+model licenses, and checking generated works before you rely on them.
+
+By installing or running the software, you confirm that you have read and
+understood this AS-IS notice and agree to use the software at your own risk.
+
+Copyright notices and the GNU Affero General Public License v3 for
+MarvinOS-authored software are provided separately (see LICENSE).

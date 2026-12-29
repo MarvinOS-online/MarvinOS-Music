@@ -1,0 +1,30 @@
+#!/bin/sh
+# Download ACE-Step 1.5 checkpoints into the installed package tree.
+set -eu
+ROOT=/opt/marvinos-music
+CKPT="${ROOT}/vendor/ACE-Step-1.5/checkpoints"
+PYTHON="${ROOT}/.venv-acestep/bin/python"
+MARKER="${CKPT}/acestep-v15-turbo/model.safetensors"
+
+if [ -f "${MARKER}" ]; then
+  exit 0
+fi
+if [ ! -x "${PYTHON}" ]; then
+  echo "ACE-Step environment is missing." >&2
+  exit 1
+fi
+
+mkdir -p "${CKPT}"
+export MARVINOS_MUSIC_ROOT="${ROOT}"
+export ACESTEP_PROJECT_ROOT="${ROOT}/vendor/ACE-Step-1.5"
+export ACESTEP_CHECKPOINTS_DIR="${CKPT}"
+export PYTHONPATH="${ROOT}/vendor/ACE-Step-1.5${PYTHONPATH:+:$PYTHONPATH}"
+"${PYTHON}" - <<'PY'
+from pathlib import Path
+from acestep.model_downloader import download_main_model
+
+ok, message = download_main_model(Path("/opt/marvinos-music/vendor/ACE-Step-1.5/checkpoints"))
+print(message)
+raise SystemExit(0 if ok else 1)
+PY
+chmod -R a+rX "${CKPT}"

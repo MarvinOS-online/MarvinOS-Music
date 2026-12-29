@@ -1,0 +1,7 @@
+#!/bin/sh
+set -eu
+ROOT=/opt/marvinos-music
+export MARVINOS_MUSIC_ROOT="${MARVINOS_MUSIC_ROOT:-$ROOT}"
+export PYTHONPATH="${ROOT}/src${PYTHONPATH:+:$PYTHONPATH}"
+export PATH="/usr/bin:/bin${PATH:+:$PATH}"
+exec /usr/bin/python3 -m marvinos_music "$@"

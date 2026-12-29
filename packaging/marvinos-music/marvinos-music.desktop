@@ -1,0 +1,9 @@
+[Desktop Entry]
+Name=MarvinOS Music
+Comment=Create local music
+Exec=/usr/bin/marvinos-music
+Icon=marvinos-music
+Terminal=false
+Type=Application
+Categories=AudioVideo;Audio;
+StartupNotify=true
